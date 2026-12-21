@@ -1,0 +1,10 @@
+{
+  "name": "Infinity Capital Group",
+  "short_name": "ICG",
+  "start_url": "https://infinity-icg.github.io/ICG-TEST/",
+  "scope": "https://infinity-icg.github.io/ICG-TEST/",
+  "display": "standalone",
+  "background_color": "#F6F8FB",
+  "theme_color": "#0B1F3A",
+  "icons": [{ "src": "https://infinity-icg.github.io/ICG-TEST/assets/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
